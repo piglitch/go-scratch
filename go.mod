@@ -1,3 +1,3 @@
-module main.go
+module go-scratch
 
-go 1.27.5
+go 1.27.2
